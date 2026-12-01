@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Mohamed Triki 👋</h1>
 <p align="center">
-  <b>Computer Engineering Student @ IIT Sfax · AI & Full-Stack Developer · IEEE Leader</b><br/>
+  <b>Computer Engineering Student @ IIT Sfax · AI & Full-Stack Developer </b><br/>
   Spring Boot microservices · Angular · Flutter · Python / FastAPI · Machine Learning, RAG & LLM agents
 </p>
 
@@ -22,7 +22,7 @@
 - 💼 **7 internships** in AI, full-stack and ERP: AFEC-Tunisia (RAG chatbot for civil-engineering standards), SOTECA Electric (AI), LYNX-ERP Solutions, HTWK Leipzig 🇩🇪 (data analysis), Polysoft&Co, Knauf Plâtres 🇩🇿 (SAP ERP), Clinisys ERP
 - 🏗️ I build **end-to-end products**: microservice back-ends, web & mobile front-ends, and the AI that runs inside them
 - 🤖 Currently building **SmartCampus AI**, an agentic university-orientation chatbot (French, Tunisian dialect & Arabizi)
-- 🧭 Founder & Chairman of the **IEEE ESPIN Student Branch** · Member of IEEE IIT SB · Executive board of ADDS Sfax
+- 🧭 Founder & Chairman of the **IEEE ESPIN Student Branch** · Member of IEEE IIT SB · Executive board of ADDS Sfax . 
 - 🌍 Arabic (native) · French (**DELF B2**) · English · 📍 Sfax, Tunisia
 
 ### 🚀 Featured projects
